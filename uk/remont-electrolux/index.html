@@ -61,28 +61,100 @@
 
 
           <script type="application/ld+json">
-          {
-            "@context":
-              "https://schema.org",
-
-            "@type":
-              "LocalBusiness",
-
-            "name":
-              "remontstiralok.kh.ua",
-
-            "url":
-              "https://remontstiralok.kh.ua/uk/remont-electrolux/",
-
-            "telephone":
-              "+380671371673",
-
-            "areaServed":
-              "Kharkiv",
-
-            "priceRange":
-              "₴₴"
-          }
+            {
+              "@context": "https://schema.org",
+              "@graph": [
+                {
+                  "@type": "Organization",
+                  "@id": "https://remontstiralok.kh.ua/#organization",
+                  "name": "remontstiralok.kh.ua",
+                  "url": "https://remontstiralok.kh.ua/",
+                  "telephone": "+380671371673",
+                  "areaServed": [
+                    {
+                      "@type": "City",
+                      "name": "Харків"
+                    },
+                    {
+                      "@type": "AdministrativeArea",
+                      "name": "Харківська область"
+                    }
+                  ]
+                },
+                {
+                  "@type": "WebSite",
+                  "@id": "https://remontstiralok.kh.ua/#website",
+                  "url": "https://remontstiralok.kh.ua/",
+                  "name": "remontstiralok.kh.ua",
+                  "publisher": {
+                    "@id": "https://remontstiralok.kh.ua/#organization"
+                  },
+                  "inLanguage": [
+                    "ru",
+                    "uk"
+                  ]
+                },
+                {
+                  "@type": "WebPage",
+                  "@id": "https://remontstiralok.kh.ua/uk/remont-electrolux/#webpage",
+                  "url": "https://remontstiralok.kh.ua/uk/remont-electrolux/",
+                  "name": "Ремонт пральних машин Electrolux у Харкові вдома",
+                  "description": "Ремонт пральних машин Electrolux у Харкові вдома. Помилки E20, E40, E60, збої нагріву та блокування люка. Діагностика без ремонту — 600 грн, при ремонті — безкоштовно.",
+                  "inLanguage": "uk",
+                  "isPartOf": {
+                    "@id": "https://remontstiralok.kh.ua/#website"
+                  },
+                  "publisher": {
+                    "@id": "https://remontstiralok.kh.ua/#organization"
+                  },
+                  "mainEntity": {
+                    "@id": "https://remontstiralok.kh.ua/uk/remont-electrolux/#service"
+                  },
+                  "breadcrumb": {
+                    "@id": "https://remontstiralok.kh.ua/uk/remont-electrolux/#breadcrumb"
+                  }
+                },
+                {
+                  "@type": "Service",
+                  "@id": "https://remontstiralok.kh.ua/uk/remont-electrolux/#service",
+                  "name": "Ремонт пральних машин Electrolux вдома",
+                  "serviceType": "Ремонт пральних машин Electrolux вдома",
+                  "url": "https://remontstiralok.kh.ua/uk/remont-electrolux/",
+                  "description": "Ремонт пральних машин Electrolux у Харкові вдома. Помилки E20, E40, E60, збої нагріву та блокування люка. Діагностика без ремонту — 600 грн, при ремонті — безкоштовно.",
+                  "provider": {
+                    "@id": "https://remontstiralok.kh.ua/#organization"
+                  },
+                  "areaServed": [
+                    {
+                      "@type": "City",
+                      "name": "Харків"
+                    },
+                    {
+                      "@type": "AdministrativeArea",
+                      "name": "Харківська область"
+                    }
+                  ]
+                },
+                {
+                  "@type": "BreadcrumbList",
+                  "@id": "https://remontstiralok.kh.ua/uk/remont-electrolux/#breadcrumb",
+                  "itemListElement": [
+                    {
+                      "@type": "ListItem",
+                      "position": 1,
+                      "name": "Головна",
+                      "item": "https://remontstiralok.kh.ua/uk/"
+                    },
+                    {
+                      "@type": "ListItem",
+                      "position": 2,
+                      "name": "Ремонт пральних машин Electrolux вдома",
+                      "item": "https://remontstiralok.kh.ua/uk/remont-electrolux/"
+                    }
+                  ]
+                }
+              ]
+            }
           </script>
 
 

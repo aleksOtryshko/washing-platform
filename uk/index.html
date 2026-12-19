@@ -61,28 +61,109 @@
 
 
           <script type="application/ld+json">
-          {
-            "@context":
-              "https://schema.org",
-
-            "@type":
-              "LocalBusiness",
-
-            "name":
-              "remontstiralok.kh.ua",
-
-            "url":
-              "https://remontstiralok.kh.ua/uk/",
-
-            "telephone":
-              "+380671371673",
-
-            "areaServed":
-              "Kharkiv",
-
-            "priceRange":
-              "₴₴"
-          }
+            {
+              "@context": "https://schema.org",
+              "@graph": [
+                {
+                  "@type": "Organization",
+                  "@id": "https://remontstiralok.kh.ua/#organization",
+                  "name": "remontstiralok.kh.ua",
+                  "url": "https://remontstiralok.kh.ua/",
+                  "telephone": "+380671371673",
+                  "areaServed": [
+                    {
+                      "@type": "City",
+                      "name": "Харків"
+                    },
+                    {
+                      "@type": "AdministrativeArea",
+                      "name": "Харківська область"
+                    }
+                  ]
+                },
+                {
+                  "@type": "WebSite",
+                  "@id": "https://remontstiralok.kh.ua/#website",
+                  "url": "https://remontstiralok.kh.ua/",
+                  "name": "remontstiralok.kh.ua",
+                  "publisher": {
+                    "@id": "https://remontstiralok.kh.ua/#organization"
+                  },
+                  "inLanguage": [
+                    "ru",
+                    "uk"
+                  ]
+                },
+                {
+                  "@type": "WebPage",
+                  "@id": "https://remontstiralok.kh.ua/uk/#webpage",
+                  "url": "https://remontstiralok.kh.ua/uk/",
+                  "name": "Ремонт пральних машин у Харкові вдома — виклик майстра",
+                  "description": "Ремонт пральних машин вдома у Харкові та області. Виклик майстра, ціни на ремонт. Виїзд і діагностика без ремонту — 600 грн, при ремонті — без окремої оплати.",
+                  "inLanguage": "uk",
+                  "isPartOf": {
+                    "@id": "https://remontstiralok.kh.ua/#website"
+                  },
+                  "publisher": {
+                    "@id": "https://remontstiralok.kh.ua/#organization"
+                  },
+                  "mainEntity": {
+                    "@id": "https://remontstiralok.kh.ua/uk/#service"
+                  },
+                  "mentions": {
+                    "@id": "https://remontstiralok.kh.ua/uk/price/#diagnostics"
+                  }
+                },
+                {
+                  "@type": "Service",
+                  "@id": "https://remontstiralok.kh.ua/uk/#service",
+                  "name": "Ремонт пральних машин вдома",
+                  "serviceType": "Ремонт пральних машин вдома",
+                  "url": "https://remontstiralok.kh.ua/uk/",
+                  "description": "Ремонт пральних машин вдома у Харкові та області. Виклик майстра, ціни на ремонт. Виїзд і діагностика без ремонту — 600 грн, при ремонті — без окремої оплати.",
+                  "provider": {
+                    "@id": "https://remontstiralok.kh.ua/#organization"
+                  },
+                  "areaServed": [
+                    {
+                      "@type": "City",
+                      "name": "Харків"
+                    },
+                    {
+                      "@type": "AdministrativeArea",
+                      "name": "Харківська область"
+                    }
+                  ]
+                },
+                {
+                  "@type": "Service",
+                  "@id": "https://remontstiralok.kh.ua/uk/price/#diagnostics",
+                  "name": "Виїзд майстра та діагностика без ремонту",
+                  "description": "Виїзд і діагностика без ремонту — 600 грн. Якщо майстер розпочинає ремонт, виїзд і діагностика окремо не оплачуються.",
+                  "url": "https://remontstiralok.kh.ua/uk/price/",
+                  "provider": {
+                    "@id": "https://remontstiralok.kh.ua/#organization"
+                  },
+                  "areaServed": [
+                    {
+                      "@type": "City",
+                      "name": "Харків"
+                    },
+                    {
+                      "@type": "AdministrativeArea",
+                      "name": "Харківська область"
+                    }
+                  ],
+                  "offers": {
+                    "@type": "Offer",
+                    "name": "Діагностика без ремонту",
+                    "price": 600,
+                    "priceCurrency": "UAH",
+                    "url": "https://remontstiralok.kh.ua/uk/price/"
+                  }
+                }
+              ]
+            }
           </script>
 
 

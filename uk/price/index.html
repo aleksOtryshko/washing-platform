@@ -61,28 +61,109 @@
 
 
           <script type="application/ld+json">
-          {
-            "@context":
-              "https://schema.org",
-
-            "@type":
-              "LocalBusiness",
-
-            "name":
-              "remontstiralok.kh.ua",
-
-            "url":
-              "https://remontstiralok.kh.ua/uk/price/",
-
-            "telephone":
-              "+380671371673",
-
-            "areaServed":
-              "Kharkiv",
-
-            "priceRange":
-              "₴₴"
-          }
+            {
+              "@context": "https://schema.org",
+              "@graph": [
+                {
+                  "@type": "Organization",
+                  "@id": "https://remontstiralok.kh.ua/#organization",
+                  "name": "remontstiralok.kh.ua",
+                  "url": "https://remontstiralok.kh.ua/",
+                  "telephone": "+380671371673",
+                  "areaServed": [
+                    {
+                      "@type": "City",
+                      "name": "Харків"
+                    },
+                    {
+                      "@type": "AdministrativeArea",
+                      "name": "Харківська область"
+                    }
+                  ]
+                },
+                {
+                  "@type": "WebSite",
+                  "@id": "https://remontstiralok.kh.ua/#website",
+                  "url": "https://remontstiralok.kh.ua/",
+                  "name": "remontstiralok.kh.ua",
+                  "publisher": {
+                    "@id": "https://remontstiralok.kh.ua/#organization"
+                  },
+                  "inLanguage": [
+                    "ru",
+                    "uk"
+                  ]
+                },
+                {
+                  "@type": "WebPage",
+                  "@id": "https://remontstiralok.kh.ua/uk/price/#webpage",
+                  "url": "https://remontstiralok.kh.ua/uk/price/",
+                  "name": "Ціни на ремонт пральних машин у Харкові вдома — прайс",
+                  "description": "Ціни на ремонт пральних машин у Харкові: заміна ТЕНа, насоса, підшипників та інші роботи. Виїзд і діагностика без ремонту — 600 грн, при ремонті — без окремої оплати.",
+                  "inLanguage": "uk",
+                  "isPartOf": {
+                    "@id": "https://remontstiralok.kh.ua/#website"
+                  },
+                  "publisher": {
+                    "@id": "https://remontstiralok.kh.ua/#organization"
+                  },
+                  "about": {
+                    "@id": "https://remontstiralok.kh.ua/uk/#service"
+                  },
+                  "breadcrumb": {
+                    "@id": "https://remontstiralok.kh.ua/uk/price/#breadcrumb"
+                  },
+                  "mentions": {
+                    "@id": "https://remontstiralok.kh.ua/uk/price/#diagnostics"
+                  }
+                },
+                {
+                  "@type": "Service",
+                  "@id": "https://remontstiralok.kh.ua/uk/price/#diagnostics",
+                  "name": "Виїзд майстра та діагностика без ремонту",
+                  "description": "Виїзд і діагностика без ремонту — 600 грн. Якщо майстер розпочинає ремонт, виїзд і діагностика окремо не оплачуються.",
+                  "url": "https://remontstiralok.kh.ua/uk/price/",
+                  "provider": {
+                    "@id": "https://remontstiralok.kh.ua/#organization"
+                  },
+                  "areaServed": [
+                    {
+                      "@type": "City",
+                      "name": "Харків"
+                    },
+                    {
+                      "@type": "AdministrativeArea",
+                      "name": "Харківська область"
+                    }
+                  ],
+                  "offers": {
+                    "@type": "Offer",
+                    "name": "Діагностика без ремонту",
+                    "price": 600,
+                    "priceCurrency": "UAH",
+                    "url": "https://remontstiralok.kh.ua/uk/price/"
+                  }
+                },
+                {
+                  "@type": "BreadcrumbList",
+                  "@id": "https://remontstiralok.kh.ua/uk/price/#breadcrumb",
+                  "itemListElement": [
+                    {
+                      "@type": "ListItem",
+                      "position": 1,
+                      "name": "Головна",
+                      "item": "https://remontstiralok.kh.ua/uk/"
+                    },
+                    {
+                      "@type": "ListItem",
+                      "position": 2,
+                      "name": "Ціни на ремонт",
+                      "item": "https://remontstiralok.kh.ua/uk/price/"
+                    }
+                  ]
+                }
+              ]
+            }
           </script>
 
 

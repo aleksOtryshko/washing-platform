@@ -61,28 +61,100 @@
 
 
           <script type="application/ld+json">
-          {
-            "@context":
-              "https://schema.org",
-
-            "@type":
-              "LocalBusiness",
-
-            "name":
-              "remontstiralok.kh.ua",
-
-            "url":
-              "https://remontstiralok.kh.ua/remont-indesit/",
-
-            "telephone":
-              "+380671371673",
-
-            "areaServed":
-              "Kharkiv",
-
-            "priceRange":
-              "₴₴"
-          }
+            {
+              "@context": "https://schema.org",
+              "@graph": [
+                {
+                  "@type": "Organization",
+                  "@id": "https://remontstiralok.kh.ua/#organization",
+                  "name": "remontstiralok.kh.ua",
+                  "url": "https://remontstiralok.kh.ua/",
+                  "telephone": "+380671371673",
+                  "areaServed": [
+                    {
+                      "@type": "City",
+                      "name": "Харків"
+                    },
+                    {
+                      "@type": "AdministrativeArea",
+                      "name": "Харківська область"
+                    }
+                  ]
+                },
+                {
+                  "@type": "WebSite",
+                  "@id": "https://remontstiralok.kh.ua/#website",
+                  "url": "https://remontstiralok.kh.ua/",
+                  "name": "remontstiralok.kh.ua",
+                  "publisher": {
+                    "@id": "https://remontstiralok.kh.ua/#organization"
+                  },
+                  "inLanguage": [
+                    "ru",
+                    "uk"
+                  ]
+                },
+                {
+                  "@type": "WebPage",
+                  "@id": "https://remontstiralok.kh.ua/remont-indesit/#webpage",
+                  "url": "https://remontstiralok.kh.ua/remont-indesit/",
+                  "name": "Ремонт стиральных машин Indesit в Харькове на дому",
+                  "description": "Ремонт стиральных машин Indesit в Харькове на дому. Ошибки F05, F08, F12, неисправности нагрева и управления. Диагностика без ремонта — 600 грн, при ремонте — бесплатно.",
+                  "inLanguage": "ru",
+                  "isPartOf": {
+                    "@id": "https://remontstiralok.kh.ua/#website"
+                  },
+                  "publisher": {
+                    "@id": "https://remontstiralok.kh.ua/#organization"
+                  },
+                  "mainEntity": {
+                    "@id": "https://remontstiralok.kh.ua/remont-indesit/#service"
+                  },
+                  "breadcrumb": {
+                    "@id": "https://remontstiralok.kh.ua/remont-indesit/#breadcrumb"
+                  }
+                },
+                {
+                  "@type": "Service",
+                  "@id": "https://remontstiralok.kh.ua/remont-indesit/#service",
+                  "name": "Ремонт стиральных машин Indesit на дому",
+                  "serviceType": "Ремонт стиральных машин Indesit на дому",
+                  "url": "https://remontstiralok.kh.ua/remont-indesit/",
+                  "description": "Ремонт стиральных машин Indesit в Харькове на дому. Ошибки F05, F08, F12, неисправности нагрева и управления. Диагностика без ремонта — 600 грн, при ремонте — бесплатно.",
+                  "provider": {
+                    "@id": "https://remontstiralok.kh.ua/#organization"
+                  },
+                  "areaServed": [
+                    {
+                      "@type": "City",
+                      "name": "Харків"
+                    },
+                    {
+                      "@type": "AdministrativeArea",
+                      "name": "Харківська область"
+                    }
+                  ]
+                },
+                {
+                  "@type": "BreadcrumbList",
+                  "@id": "https://remontstiralok.kh.ua/remont-indesit/#breadcrumb",
+                  "itemListElement": [
+                    {
+                      "@type": "ListItem",
+                      "position": 1,
+                      "name": "Главная",
+                      "item": "https://remontstiralok.kh.ua/"
+                    },
+                    {
+                      "@type": "ListItem",
+                      "position": 2,
+                      "name": "Ремонт стиральных машин Indesit на дому",
+                      "item": "https://remontstiralok.kh.ua/remont-indesit/"
+                    }
+                  ]
+                }
+              ]
+            }
           </script>
 
 

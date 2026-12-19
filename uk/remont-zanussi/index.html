@@ -61,28 +61,100 @@
 
 
           <script type="application/ld+json">
-          {
-            "@context":
-              "https://schema.org",
-
-            "@type":
-              "LocalBusiness",
-
-            "name":
-              "remontstiralok.kh.ua",
-
-            "url":
-              "https://remontstiralok.kh.ua/uk/remont-zanussi/",
-
-            "telephone":
-              "+380671371673",
-
-            "areaServed":
-              "Kharkiv",
-
-            "priceRange":
-              "₴₴"
-          }
+            {
+              "@context": "https://schema.org",
+              "@graph": [
+                {
+                  "@type": "Organization",
+                  "@id": "https://remontstiralok.kh.ua/#organization",
+                  "name": "remontstiralok.kh.ua",
+                  "url": "https://remontstiralok.kh.ua/",
+                  "telephone": "+380671371673",
+                  "areaServed": [
+                    {
+                      "@type": "City",
+                      "name": "Харків"
+                    },
+                    {
+                      "@type": "AdministrativeArea",
+                      "name": "Харківська область"
+                    }
+                  ]
+                },
+                {
+                  "@type": "WebSite",
+                  "@id": "https://remontstiralok.kh.ua/#website",
+                  "url": "https://remontstiralok.kh.ua/",
+                  "name": "remontstiralok.kh.ua",
+                  "publisher": {
+                    "@id": "https://remontstiralok.kh.ua/#organization"
+                  },
+                  "inLanguage": [
+                    "ru",
+                    "uk"
+                  ]
+                },
+                {
+                  "@type": "WebPage",
+                  "@id": "https://remontstiralok.kh.ua/uk/remont-zanussi/#webpage",
+                  "url": "https://remontstiralok.kh.ua/uk/remont-zanussi/",
+                  "name": "Ремонт пральних машин Zanussi у Харкові вдома",
+                  "description": "Ремонт пральних машин Zanussi у Харкові вдома. Помилки E20, E40, проблеми з дверцятами, зливом та віджимом. Діагностика без ремонту — 600 грн, при ремонті — безкоштовно.",
+                  "inLanguage": "uk",
+                  "isPartOf": {
+                    "@id": "https://remontstiralok.kh.ua/#website"
+                  },
+                  "publisher": {
+                    "@id": "https://remontstiralok.kh.ua/#organization"
+                  },
+                  "mainEntity": {
+                    "@id": "https://remontstiralok.kh.ua/uk/remont-zanussi/#service"
+                  },
+                  "breadcrumb": {
+                    "@id": "https://remontstiralok.kh.ua/uk/remont-zanussi/#breadcrumb"
+                  }
+                },
+                {
+                  "@type": "Service",
+                  "@id": "https://remontstiralok.kh.ua/uk/remont-zanussi/#service",
+                  "name": "Ремонт пральних машин Zanussi вдома",
+                  "serviceType": "Ремонт пральних машин Zanussi вдома",
+                  "url": "https://remontstiralok.kh.ua/uk/remont-zanussi/",
+                  "description": "Ремонт пральних машин Zanussi у Харкові вдома. Помилки E20, E40, проблеми з дверцятами, зливом та віджимом. Діагностика без ремонту — 600 грн, при ремонті — безкоштовно.",
+                  "provider": {
+                    "@id": "https://remontstiralok.kh.ua/#organization"
+                  },
+                  "areaServed": [
+                    {
+                      "@type": "City",
+                      "name": "Харків"
+                    },
+                    {
+                      "@type": "AdministrativeArea",
+                      "name": "Харківська область"
+                    }
+                  ]
+                },
+                {
+                  "@type": "BreadcrumbList",
+                  "@id": "https://remontstiralok.kh.ua/uk/remont-zanussi/#breadcrumb",
+                  "itemListElement": [
+                    {
+                      "@type": "ListItem",
+                      "position": 1,
+                      "name": "Головна",
+                      "item": "https://remontstiralok.kh.ua/uk/"
+                    },
+                    {
+                      "@type": "ListItem",
+                      "position": 2,
+                      "name": "Ремонт пральних машин Zanussi вдома",
+                      "item": "https://remontstiralok.kh.ua/uk/remont-zanussi/"
+                    }
+                  ]
+                }
+              ]
+            }
           </script>
 
 

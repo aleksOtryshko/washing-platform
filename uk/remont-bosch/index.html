@@ -61,28 +61,100 @@
 
 
           <script type="application/ld+json">
-          {
-            "@context":
-              "https://schema.org",
-
-            "@type":
-              "LocalBusiness",
-
-            "name":
-              "remontstiralok.kh.ua",
-
-            "url":
-              "https://remontstiralok.kh.ua/uk/remont-bosch/",
-
-            "telephone":
-              "+380671371673",
-
-            "areaServed":
-              "Kharkiv",
-
-            "priceRange":
-              "₴₴"
-          }
+            {
+              "@context": "https://schema.org",
+              "@graph": [
+                {
+                  "@type": "Organization",
+                  "@id": "https://remontstiralok.kh.ua/#organization",
+                  "name": "remontstiralok.kh.ua",
+                  "url": "https://remontstiralok.kh.ua/",
+                  "telephone": "+380671371673",
+                  "areaServed": [
+                    {
+                      "@type": "City",
+                      "name": "Харків"
+                    },
+                    {
+                      "@type": "AdministrativeArea",
+                      "name": "Харківська область"
+                    }
+                  ]
+                },
+                {
+                  "@type": "WebSite",
+                  "@id": "https://remontstiralok.kh.ua/#website",
+                  "url": "https://remontstiralok.kh.ua/",
+                  "name": "remontstiralok.kh.ua",
+                  "publisher": {
+                    "@id": "https://remontstiralok.kh.ua/#organization"
+                  },
+                  "inLanguage": [
+                    "ru",
+                    "uk"
+                  ]
+                },
+                {
+                  "@type": "WebPage",
+                  "@id": "https://remontstiralok.kh.ua/uk/remont-bosch/#webpage",
+                  "url": "https://remontstiralok.kh.ua/uk/remont-bosch/",
+                  "name": "Ремонт пральних машин Bosch у Харкові вдома — виклик майстра",
+                  "description": "Ремонт пральних машин Bosch вдома в Харкові та області. Не зливає воду, помилки E18 та E23, протікання, проблеми з нагріванням. Діагностика при ремонті безкоштовна, без ремонту — 600 грн.",
+                  "inLanguage": "uk",
+                  "isPartOf": {
+                    "@id": "https://remontstiralok.kh.ua/#website"
+                  },
+                  "publisher": {
+                    "@id": "https://remontstiralok.kh.ua/#organization"
+                  },
+                  "mainEntity": {
+                    "@id": "https://remontstiralok.kh.ua/uk/remont-bosch/#service"
+                  },
+                  "breadcrumb": {
+                    "@id": "https://remontstiralok.kh.ua/uk/remont-bosch/#breadcrumb"
+                  }
+                },
+                {
+                  "@type": "Service",
+                  "@id": "https://remontstiralok.kh.ua/uk/remont-bosch/#service",
+                  "name": "Ремонт пральних машин Bosch вдома",
+                  "serviceType": "Ремонт пральних машин Bosch вдома",
+                  "url": "https://remontstiralok.kh.ua/uk/remont-bosch/",
+                  "description": "Ремонт пральних машин Bosch вдома в Харкові та області. Не зливає воду, помилки E18 та E23, протікання, проблеми з нагріванням. Діагностика при ремонті безкоштовна, без ремонту — 600 грн.",
+                  "provider": {
+                    "@id": "https://remontstiralok.kh.ua/#organization"
+                  },
+                  "areaServed": [
+                    {
+                      "@type": "City",
+                      "name": "Харків"
+                    },
+                    {
+                      "@type": "AdministrativeArea",
+                      "name": "Харківська область"
+                    }
+                  ]
+                },
+                {
+                  "@type": "BreadcrumbList",
+                  "@id": "https://remontstiralok.kh.ua/uk/remont-bosch/#breadcrumb",
+                  "itemListElement": [
+                    {
+                      "@type": "ListItem",
+                      "position": 1,
+                      "name": "Головна",
+                      "item": "https://remontstiralok.kh.ua/uk/"
+                    },
+                    {
+                      "@type": "ListItem",
+                      "position": 2,
+                      "name": "Ремонт пральних машин Bosch вдома",
+                      "item": "https://remontstiralok.kh.ua/uk/remont-bosch/"
+                    }
+                  ]
+                }
+              ]
+            }
           </script>
 
 
